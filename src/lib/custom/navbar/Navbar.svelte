@@ -141,7 +141,7 @@
           <NavigationMenu.Trigger
             class="text-[#ABEDF8] hover:text-blue-900 hover:bg-white/10 hover:outline  hover:outline-white/10 focus-visible:bg-white/10 focus-visible:text-blue-900 focus-visible:outline-hidden group inline-flex h-10 w-max items-center justify-center rounded-xl bg-transparent px-4 py-2 text-lg font-medium transition-all duration-300 disabled:pointer-events-none disabled:opacity-50 data-[state=open]:bg-white/10 data-[state=open]:text-blue-900"
           >
-            Use Cases
+            Use Casess
             <ChevronDown
               class="relative top-[1px] ml-1 size-3 transition-transform duration-300 group-data-[state=open]:rotate-180"
               aria-hidden="true"
